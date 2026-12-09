@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goblin Siege: Castle Defense</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="frame">
+      <header class="topbar">
+        <div class="stat" title="Gold">
+          <span class="coin" aria-hidden="true"></span>
+          <span id="gold-value" class="stat-value">100</span>
+        </div>
+        <div class="stat" title="Wave">
+          <span class="stat-label">Wave</span>
+          <span id="wave-value" class="stat-value">0 / 10</span>
+        </div>
+        <div class="stat" title="Phase">
+          <span class="stat-label">Phase</span>
+          <span id="phase-value" class="stat-value">Menu</span>
+        </div>
+      </header>
+
+      <div class="board">
+        <canvas id="game" width="1200" height="600" aria-label="Battlefield"></canvas>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+        <section id="build-panel" class="build-panel" aria-label="Build and recruit">
+          <h2 class="panel-title">War Council</h2>
+          <div class="panel-group">
+            <h3 class="group-title">Recruit</h3>
+            <div class="button-row">
+              <button type="button" class="btn unit-btn" data-recruit="lightCavalry">
+                <span class="btn-name">Light Cavalry</span>
+                <span class="btn-cost"><span class="coin coin-small" aria-hidden="true"></span><span data-cost="50">50</span></span>
+              </button>
+              <button type="button" class="btn unit-btn" data-recruit="mountedArcher">
+                <span class="btn-name">Mounted Archer</span>
+                <span class="btn-cost"><span class="coin coin-small" aria-hidden="true"></span><span data-cost="75">75</span></span>
+              </button>
+              <button type="button" class="btn unit-btn" data-recruit="heavyCavalry">
+                <span class="btn-name">Heavy Cavalry</span>
+                <span class="btn-cost"><span class="coin coin-small" aria-hidden="true"></span><span data-cost="120">120</span></span>
+              </button>
+            </div>
+          </div>
+          <div class="panel-group">
+            <h3 class="group-title">Fortify</h3>
+            <div class="button-row">
+              <button type="button" class="btn" id="btn-wall">
+                <span class="btn-name">Build Wall</span>
+                <span class="btn-cost"><span class="coin coin-small" aria-hidden="true"></span><span data-cost="60">60</span></span>
+              </button>
+              <button type="button" class="btn" id="btn-tower">
+                <span class="btn-name">Build Tower</span>
+                <span class="btn-cost"><span class="coin coin-small" aria-hidden="true"></span><span data-cost="100">100</span></span>
+              </button>
+              <button type="button" class="btn" id="btn-repair">
+                <span class="btn-name">Repair Castle</span>
+                <span class="btn-cost"><span class="coin coin-small" aria-hidden="true"></span><span data-cost="40">40</span></span>
+              </button>
+            </div>
+          </div>
+          <div class="panel-group panel-group-action">
+            <button type="button" class="btn btn-primary" id="btn-start-wave">Start Wave</button>
+          </div>
+        </section>
+
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <h1 id="overlay-title" class="overlay-title">Goblin Siege</h1>
+            <p id="overlay-subtitle" class="overlay-subtitle">Defend the castle through ten waves of goblins.</p>
+            <button type="button" id="overlay-button" class="btn btn-primary">Start</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footnote">Hold the line, Commander.</footer>
+    </div>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

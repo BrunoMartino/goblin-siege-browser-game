@@ -1,0 +1,9 @@
+.opencode/
+docs/
+especs/
+tools/
+.git/
+node_modules/
+Dockerfile
+docker-compose.yml
+.dockerignore

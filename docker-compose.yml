@@ -1,0 +1,7 @@
+services:
+  goblin-siege:
+    build: .
+    container_name: goblin-siege
+    ports:
+      - "8091:80"
+    restart: unless-stopped

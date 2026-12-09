@@ -1,0 +1,266 @@
+{
+  ".opencode/skills/amaterasu/_jutsu/ui-ux-pro-max/cli/go.mod": {
+    "mtime": 1796753921.6614647,
+    "seen": 1796766907.6103137,
+    "ast_hash": "f94407dd173c919eee64974b20e77da9",
+    "semantic_hash": "f94407dd173c919eee64974b20e77da9"
+  },
+  ".opencode/skills/amaterasu/_jutsu/ui-ux-pro-max/cli/internal/audit/audit.go": {
+    "mtime": 1796753921.7079895,
+    "seen": 1796766907.6103187,
+    "ast_hash": "f9aedabb8a07a0c69b6a8fa6c9748d60",
+    "semantic_hash": "f9aedabb8a07a0c69b6a8fa6c9748d60"
+  },
+  ".opencode/skills/amaterasu/_jutsu/ui-ux-pro-max/cli/internal/bm25/bm25.go": {
+    "mtime": 1796753921.652916,
+    "seen": 1796766907.6103208,
+    "ast_hash": "013a6a709cafd1fcdc66969d14aca8de",
+    "semantic_hash": "013a6a709cafd1fcdc66969d14aca8de"
+  },
+  ".opencode/skills/amaterasu/_jutsu/ui-ux-pro-max/cli/internal/config/config.go": {
+    "mtime": 1796753921.7059758,
+    "seen": 1796766907.610322,
+    "ast_hash": "d6f9a1a946c5d1662ba7216bc90dce18",
+    "semantic_hash": "d6f9a1a946c5d1662ba7216bc90dce18"
+  },
+  ".opencode/skills/amaterasu/_jutsu/ui-ux-pro-max/cli/internal/data/data.go": {
+    "mtime": 1796753921.7059758,
+    "seen": 1796766907.610323,
+    "ast_hash": "f66952a043274b92521843523c3c4dde",
+    "semantic_hash": "f66952a043274b92521843523c3c4dde"
+  },
+  ".opencode/skills/amaterasu/_jutsu/ui-ux-pro-max/cli/internal/search/search.go": {
+    "mtime": 1796753921.706496,
+    "seen": 1796766907.610324,
+    "ast_hash": "8a11578569ef69ebdd748fd0d6e78b4d",
+    "semantic_hash": "8a11578569ef69ebdd748fd0d6e78b4d"
+  },
+  ".opencode/skills/amaterasu/_jutsu/ui-ux-pro-max/cli/main.go": {
+    "mtime": 1796753921.714704,
+    "seen": 1796766907.6103246,
+    "ast_hash": "76d7556ee6b90e21f7a993e75ee1e0f9",
+    "semantic_hash": "76d7556ee6b90e21f7a993e75ee1e0f9"
+  },
+  ".opencode/skills/amaterasu/sugoi/references/brief.example.json": {
+    "mtime": 1796753923.619085,
+    "seen": 1796766907.6103256,
+    "ast_hash": "d5328de6424b71c07bddb93a714fd031",
+    "semantic_hash": "d5328de6424b71c07bddb93a714fd031"
+  },
+  ".opencode/skills/amaterasu/sugoi/scripts/_encoder.sh": {
+    "mtime": 1796753923.6539307,
+    "seen": 1796766907.6103265,
+    "ast_hash": "bd59f5e58aa0c947f7fead2427d6406a",
+    "semantic_hash": "bd59f5e58aa0c947f7fead2427d6406a"
+  },
+  ".opencode/skills/amaterasu/sugoi/scripts/detect_stack.sh": {
+    "mtime": 1796753923.6654358,
+    "seen": 1796766907.6103272,
+    "ast_hash": "fb639a86fa5a01c6b30e3a3b1c19585f",
+    "semantic_hash": "fb639a86fa5a01c6b30e3a3b1c19585f"
+  },
+  ".opencode/skills/amaterasu/sugoi/scripts/optimize_images.sh": {
+    "mtime": 1796753923.6926599,
+    "seen": 1796766907.610328,
+    "ast_hash": "ab58d07e112495aa93312cc219421ef3",
+    "semantic_hash": "ab58d07e112495aa93312cc219421ef3"
+  },
+  ".opencode/skills/amaterasu/sugoi/scripts/or_common.py": {
+    "mtime": 1796753923.7640593,
+    "seen": 1796766907.6103292,
+    "ast_hash": "0e4126ea9607ac822926863e664ac894",
+    "semantic_hash": "0e4126ea9607ac822926863e664ac894"
+  },
+  ".opencode/skills/amaterasu/sugoi/scripts/or_image.py": {
+    "mtime": 1796753923.7660825,
+    "seen": 1796766907.61033,
+    "ast_hash": "9cfeb439dc8344d66ce8059fd59e5993",
+    "semantic_hash": "9cfeb439dc8344d66ce8059fd59e5993"
+  },
+  ".opencode/skills/amaterasu/sugoi/scripts/or_video.py": {
+    "mtime": 1796753924.3681123,
+    "seen": 1796766907.6103308,
+    "ast_hash": "bdb52c508a549fccd37605eef78211c1",
+    "semantic_hash": "bdb52c508a549fccd37605eef78211c1"
+  },
+  ".opencode/skills/amaterasu/sugoi/scripts/slice_frames.sh": {
+    "mtime": 1796753923.9589257,
+    "seen": 1796766907.6103315,
+    "ast_hash": "564c87720a61441035edf0b253e09ac2",
+    "semantic_hash": "564c87720a61441035edf0b253e09ac2"
+  },
+  ".opencode/skills/amaterasu/sugoi/scripts/vendor_gsap.sh": {
+    "mtime": 1796753923.9581728,
+    "seen": 1796766907.6103327,
+    "ast_hash": "35ae8eb9ee2c07a42cd5e2332d08eeb1",
+    "semantic_hash": "35ae8eb9ee2c07a42cd5e2332d08eeb1"
+  },
+  ".opencode/skills/amaterasu/sugoi/scripts/verify.py": {
+    "mtime": 1796753923.9553053,
+    "seen": 1796766907.6103334,
+    "ast_hash": "2c56e9ec9d3245d1bd3d12a3436f9a7f",
+    "semantic_hash": "2c56e9ec9d3245d1bd3d12a3436f9a7f"
+  },
+  ".opencode/skills/amaterasu/sugoi/template/app.js": {
+    "mtime": 1796753924.0231838,
+    "seen": 1796766907.6103344,
+    "ast_hash": "45e8635aeac04693a08a1c1cbf0d8205",
+    "semantic_hash": "45e8635aeac04693a08a1c1cbf0d8205"
+  },
+  ".opencode/skills/amaterasu/sugoi/template/config.js": {
+    "mtime": 1796753924.3161545,
+    "seen": 1796766907.6103354,
+    "ast_hash": "dfc305693f04c010247c1d823a03e04a",
+    "semantic_hash": "dfc305693f04c010247c1d823a03e04a"
+  },
+  ".opencode/skills/amaterasu/sugoi/template/wp/sugoi-enqueue.php": {
+    "mtime": 1796753924.3502612,
+    "seen": 1796766907.6103365,
+    "ast_hash": "3374b5c578d53f2832a4b3ec576e461a",
+    "semantic_hash": "3374b5c578d53f2832a4b3ec576e461a"
+  },
+  ".opencode/skills/babylon-gardens/scripts/check.sh": {
+    "mtime": 1796753924.4326465,
+    "seen": 1796766907.6103375,
+    "ast_hash": "d67a08f5a36685add81938ea458ee4d1",
+    "semantic_hash": "d67a08f5a36685add81938ea458ee4d1"
+  },
+  ".opencode/skills/babylon-gardens/scripts/setup.sh": {
+    "mtime": 1796753924.6552444,
+    "seen": 1796766907.6103382,
+    "ast_hash": "969c0fb99ba74ac8f6c502c21c370116",
+    "semantic_hash": "969c0fb99ba74ac8f6c502c21c370116"
+  },
+  ".opencode/skills/babylon-gardens/templates/biome.json": {
+    "mtime": 1796753924.63047,
+    "seen": 1796766907.6103394,
+    "ast_hash": "4f4aad6efefb339bd888d7ef22f82dbb",
+    "semantic_hash": "4f4aad6efefb339bd888d7ef22f82dbb"
+  },
+  ".opencode/skills/babylon-gardens/templates/jscpd.json": {
+    "mtime": 1796753924.666138,
+    "seen": 1796766907.6103406,
+    "ast_hash": "54bdff62b255ebab7ab36cc4bb92ecb9",
+    "semantic_hash": "54bdff62b255ebab7ab36cc4bb92ecb9"
+  },
+  ".opencode/skills/babylon-gardens/templates/oxlintrc.json": {
+    "mtime": 1796753924.716632,
+    "seen": 1796766907.6103413,
+    "ast_hash": "c64e4bf6d2a013da15c82f61f197c4ca",
+    "semantic_hash": "c64e4bf6d2a013da15c82f61f197c4ca"
+  },
+  ".opencode/skills/babylon-gardens/templates/phan-config.php": {
+    "mtime": 1796753924.7548816,
+    "seen": 1796766907.6103425,
+    "ast_hash": "d1097c2317bcda40587f162df3e0f803",
+    "semantic_hash": "d1097c2317bcda40587f162df3e0f803"
+  },
+  ".opencode/skills/babylon-gardens/templates/php-cs-fixer.dist.php": {
+    "mtime": 1796753924.9417608,
+    "seen": 1796766907.6103432,
+    "ast_hash": "432fb319ff964208e72acd648e677cc3",
+    "semantic_hash": "432fb319ff964208e72acd648e677cc3"
+  },
+  ".opencode/skills/babylon-gardens/templates/quality-baseline.json": {
+    "mtime": 1796753924.9855173,
+    "seen": 1796766907.6103442,
+    "ast_hash": "ea93173fe297e93b9ebc116352f1948b",
+    "semantic_hash": "ea93173fe297e93b9ebc116352f1948b"
+  },
+  ".opencode/skills/babylon-gardens/templates/scripts/quality/aggregate.sh": {
+    "mtime": 1796753925.019355,
+    "seen": 1796766907.6103451,
+    "ast_hash": "a8870f8d215cfd8979a4c6383392168a",
+    "semantic_hash": "a8870f8d215cfd8979a4c6383392168a"
+  },
+  ".opencode/skills/babylon-gardens/templates/scripts/quality/run.sh": {
+    "mtime": 1796753925.041287,
+    "seen": 1796766907.610346,
+    "ast_hash": "cf2946548e17e274620bef8c5754e20d",
+    "semantic_hash": "cf2946548e17e274620bef8c5754e20d"
+  },
+  "js/config.js": {
+    "mtime": 1796754958.77691,
+    "seen": 1796766907.6103468,
+    "ast_hash": "5330e076bdb5f397986d72182d10b795",
+    "semantic_hash": "5330e076bdb5f397986d72182d10b795"
+  },
+  "js/engine/combat.js": {
+    "mtime": 1796755260.0301745,
+    "seen": 1796766907.6103477,
+    "ast_hash": "627819c8fe7bcbbfd6c7d59e5a50c44f",
+    "semantic_hash": "627819c8fe7bcbbfd6c7d59e5a50c44f"
+  },
+  "js/engine/economy.js": {
+    "mtime": 1796755033.786271,
+    "seen": 1796766907.6103485,
+    "ast_hash": "c5e4d6e27f1de166eb903c07ce610173",
+    "semantic_hash": "c5e4d6e27f1de166eb903c07ce610173"
+  },
+  "js/engine/entities.js": {
+    "mtime": 1796755033.7822711,
+    "seen": 1796766907.61035,
+    "ast_hash": "eac4d2803a088ef16d23f8c68832bb2b",
+    "semantic_hash": "eac4d2803a088ef16d23f8c68832bb2b"
+  },
+  "js/engine/game.js": {
+    "mtime": 1796755369.1221292,
+    "seen": 1796766907.6103506,
+    "ast_hash": "adb24efae028756bda0b032e87bcd1f3",
+    "semantic_hash": "adb24efae028756bda0b032e87bcd1f3"
+  },
+  "js/engine/state.js": {
+    "mtime": 1796754958.7804108,
+    "seen": 1796766907.6103516,
+    "ast_hash": "cbf925f14347a2c8ab4d52482f9f0b0a",
+    "semantic_hash": "cbf925f14347a2c8ab4d52482f9f0b0a"
+  },
+  "js/engine/waves.js": {
+    "mtime": 1796755033.7822711,
+    "seen": 1796766907.6103523,
+    "ast_hash": "eab65cf1b46bf58e493207f22c8297b4",
+    "semantic_hash": "eab65cf1b46bf58e493207f22c8297b4"
+  },
+  "js/main.js": {
+    "mtime": 1796761585.2314942,
+    "seen": 1796766907.6103532,
+    "ast_hash": "6319c3c4130df8a38e878f450b04d0d2",
+    "semantic_hash": "6319c3c4130df8a38e878f450b04d0d2"
+  },
+  "js/render/assets.js": {
+    "mtime": 1796760750.7438457,
+    "seen": 1796766907.6103542,
+    "ast_hash": "7b5b066b9b07918cc5a69c7843e84f1c",
+    "semantic_hash": "7b5b066b9b07918cc5a69c7843e84f1c"
+  },
+  "js/render/hud.js": {
+    "mtime": 1796757479.8092382,
+    "seen": 1796766907.610355,
+    "ast_hash": "46c3083a5eb9a8a4fd6b308dab3cbc43",
+    "semantic_hash": "46c3083a5eb9a8a4fd6b308dab3cbc43"
+  },
+  "js/render/renderer.js": {
+    "mtime": 1796761888.895368,
+    "seen": 1796766907.6103556,
+    "ast_hash": "8f79fffbbc79d80f05073c82d7627a51",
+    "semantic_hash": "8f79fffbbc79d80f05073c82d7627a51"
+  },
+  "js/render/sprites.js": {
+    "mtime": 1796761565.307503,
+    "seen": 1796766907.6103566,
+    "ast_hash": "8ea8890ec84088ea4b644023a394b806",
+    "semantic_hash": "8ea8890ec84088ea4b644023a394b806"
+  },
+  "tools/gen_sprites.py": {
+    "mtime": 1796766905.3672931,
+    "seen": 1796766907.6103573,
+    "ast_hash": "d52fa54b771428afa579247a49983a35",
+    "semantic_hash": "d52fa54b771428afa579247a49983a35"
+  },
+  "tools/pixelize.py": {
+    "mtime": 1796758679.7036052,
+    "seen": 1796766907.6103587,
+    "ast_hash": "7eed9f0f348b3dc8f3f8aa2853d404dc",
+    "semantic_hash": "7eed9f0f348b3dc8f3f8aa2853d404dc"
+  }
+}
